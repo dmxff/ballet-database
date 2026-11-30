@@ -1,41 +1,5 @@
 [
   {
-    "id": "intune-2026-2026-11-29-1015",
-    "company": "Staatsballett Berlin",
-    "city": "Berlin",
-    "venue": "Staatsoper Unter den Linden",
-    "title": "InTune (2026)",
-    "date": "2026-11-29",
-    "time": "10:15",
-    "datetime": "2026-11-29T10:15:00",
-    "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/intakt-kurs-en/370.html#a_1003"
-  },
-  {
-    "id": "the-nut-cracker-2026-11-29-1500",
-    "company": "Staatsballett Berlin",
-    "city": "Berlin",
-    "venue": "Deutsche Oper Berlin",
-    "title": "The Nut­cracker",
-    "date": "2026-11-29",
-    "time": "15:00",
-    "datetime": "2026-11-29T15:00:00",
-    "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#a_852"
-  },
-  {
-    "id": "the-nut-cracker-2026-11-29-1930",
-    "company": "Staatsballett Berlin",
-    "city": "Berlin",
-    "venue": "Deutsche Oper Berlin",
-    "title": "The Nut­cracker",
-    "date": "2026-11-29",
-    "time": "19:30",
-    "datetime": "2026-11-29T19:30:00",
-    "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#a_853"
-  },
-  {
     "id": "the-nut-cracker-2026-12-04-1930",
     "company": "Staatsballett Berlin",
     "city": "Berlin",

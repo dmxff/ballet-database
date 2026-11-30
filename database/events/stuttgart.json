@@ -8,7 +8,7 @@
     "date": "2026-11-30",
     "time": "19:00",
     "datetime": "2026-11-30T19:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17232&kassierer=web&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/the-nutcracker/9703/"
   },
   {
@@ -20,7 +20,7 @@
     "date": "2026-12-01",
     "time": "19:00",
     "datetime": "2026-12-01T19:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17234&kassierer=web&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/the-nutcracker/9704/"
   },
   {
@@ -68,7 +68,7 @@
     "date": "2026-12-06",
     "time": "11:00",
     "datetime": "2026-12-06T11:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17239&kassierer=web&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/aktion-weihnachten-en/9973/"
   },
   {
@@ -428,7 +428,7 @@
     "date": "2027-01-27",
     "time": "19:00",
     "datetime": "2027-01-27T19:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17286&kassierer=web&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/don-quixote/9582/"
   },
   {
@@ -452,7 +452,7 @@
     "date": "2027-01-29",
     "time": "19:00",
     "datetime": "2027-01-29T19:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17288&kassierer=web&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/don-quixote/9584/"
   },
   {
