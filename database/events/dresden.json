@@ -1,17 +1,5 @@
 [
   {
-    "id": "der-nussknacker-2026-11-30-1900",
-    "company": "Semperoper Ballett",
-    "city": "Dresden",
-    "venue": "Semperoper Dresden",
-    "title": "Der Nussknacker",
-    "date": "2026-11-30",
-    "time": "19:00",
-    "datetime": "2026-11-30T19:00:00",
-    "ticketUrl": "https://ticket.semperoper.de/webshop/webticket/shop?event=3158&language=de",
-    "officialUrl": "https://www.semperoper.de/spielplan/stuecke/stid/nussknacker/55959.html#a_33180"
-  },
-  {
     "id": "der-nussknacker-2026-12-06-1400",
     "company": "Semperoper Ballett",
     "city": "Dresden",
