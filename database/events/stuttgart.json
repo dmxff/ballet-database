@@ -1,29 +1,5 @@
 [
   {
-    "id": "the-nutcracker-2026-12-01-1900",
-    "company": "Stuttgart Ballet",
-    "city": "Stuttgart",
-    "venue": "Opernhaus",
-    "title": "The Nutcracker",
-    "date": "2026-12-01",
-    "time": "19:00",
-    "datetime": "2026-12-01T19:00:00",
-    "ticketUrl": null,
-    "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/the-nutcracker/9704/"
-  },
-  {
-    "id": "insights-focus-restoration-2026-12-02-1500",
-    "company": "Stuttgart Ballet",
-    "city": "Stuttgart",
-    "venue": "Staatstheater Stuttgart",
-    "title": "Insights – Focus: Restoration",
-    "date": "2026-12-02",
-    "time": "15:00",
-    "datetime": "2026-12-02T15:00:00",
-    "ticketUrl": null,
-    "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/insights-focus-restoration/10208/"
-  },
-  {
     "id": "the-nutcracker-2026-12-04-1900",
     "company": "Stuttgart Ballet",
     "city": "Stuttgart",
@@ -200,7 +176,7 @@
     "date": "2026-12-31",
     "time": "17:00",
     "datetime": "2026-12-31T17:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17263&kassierer=web&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/romeo-and-juliet/9724/"
   },
   {
@@ -224,7 +200,7 @@
     "date": "2027-01-05",
     "time": "19:00",
     "datetime": "2027-01-05T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17269&kassierer=web&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/romeo-and-juliet/9725/"
   },
   {
@@ -428,7 +404,7 @@
     "date": "2027-01-28",
     "time": "18:00",
     "datetime": "2027-01-28T18:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17287&kassierer=web&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/don-quixote/9583/"
   },
   {
@@ -444,14 +420,14 @@
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/don-quixote/9584/"
   },
   {
-    "id": "guided-tours-with-mini-dance-workshop-for-children-and-their-families-2027-01-30-1400",
+    "id": "guided-tours-with-mini-dance-workshop-for-children-and-their-families-2027-01-30-1401",
     "company": "Stuttgart Ballet",
     "city": "Stuttgart",
     "venue": "Meeting point staircase opera house",
     "title": "Guided tours with mini-dance-workshop for children and their families",
     "date": "2027-01-30",
-    "time": "14:00",
-    "datetime": "2027-01-30T14:00:00",
+    "time": "14:01",
+    "datetime": "2027-01-30T14:01:00",
     "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/guided_tours/10126/"
   },
@@ -788,7 +764,7 @@
     "date": "2027-04-24",
     "time": "19:00",
     "datetime": "2027-04-24T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=48283&kassierer=web&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/creations-xvi-xix-en/9876/"
   },
   {
@@ -1100,7 +1076,7 @@
     "date": "2027-07-11",
     "time": "19:00",
     "datetime": "2027-07-11T19:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17410&kassierer=web&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/our-cranko/9781/"
   },
   {
