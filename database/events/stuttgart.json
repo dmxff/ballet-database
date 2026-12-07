@@ -1,17 +1,5 @@
 [
   {
-    "id": "aktion-weihnachten-2026-12-06-1100",
-    "company": "Stuttgart Ballet",
-    "city": "Stuttgart",
-    "venue": "Opernhaus",
-    "title": "Aktion Weihnachten",
-    "date": "2026-12-06",
-    "time": "11:00",
-    "datetime": "2026-12-06T11:00:00",
-    "ticketUrl": null,
-    "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/aktion-weihnachten-en/9973/"
-  },
-  {
     "id": "insights-focus-john-cranko-school-2026-12-08-1400",
     "company": "Stuttgart Ballet",
     "city": "Stuttgart",
@@ -92,7 +80,7 @@
     "date": "2026-12-20",
     "time": "17:00",
     "datetime": "2026-12-20T17:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17252&kassierer=web&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/romeo-and-juliet/9719/"
   },
   {
@@ -140,7 +128,7 @@
     "date": "2026-12-28",
     "time": "19:00",
     "datetime": "2026-12-28T19:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17261&kassierer=web&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/romeo-and-juliet/9723/"
   },
   {

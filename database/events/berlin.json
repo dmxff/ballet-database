@@ -1,41 +1,5 @@
 [
   {
-    "id": "family-workshop-2026-12-06-1300",
-    "company": "Staatsballett Berlin",
-    "city": "Berlin",
-    "venue": "Deutsche Oper Berlin",
-    "title": "Family workshop",
-    "date": "2026-12-06",
-    "time": "13:00",
-    "datetime": "2026-12-06T13:00:00",
-    "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/familyworkshop-dob-en/113.html#a_1020"
-  },
-  {
-    "id": "the-nut-cracker-2026-12-06-1500",
-    "company": "Staatsballett Berlin",
-    "city": "Berlin",
-    "venue": "Deutsche Oper Berlin",
-    "title": "The Nut­cracker",
-    "date": "2026-12-06",
-    "time": "15:00",
-    "datetime": "2026-12-06T15:00:00",
-    "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#a_855"
-  },
-  {
-    "id": "the-nut-cracker-2026-12-06-1930",
-    "company": "Staatsballett Berlin",
-    "city": "Berlin",
-    "venue": "Deutsche Oper Berlin",
-    "title": "The Nut­cracker",
-    "date": "2026-12-06",
-    "time": "19:30",
-    "datetime": "2026-12-06T19:30:00",
-    "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#a_856"
-  },
-  {
     "id": "tanztanz-special-2026-12-07-1800",
     "company": "Staatsballett Berlin",
     "city": "Berlin",
