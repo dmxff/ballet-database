@@ -8,7 +8,7 @@
     "date": "2026-12-12",
     "time": "19:00",
     "datetime": "2026-12-12T19:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17243&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/the-nutcracker/9707/"
   },
   {
@@ -80,7 +80,7 @@
     "date": "2026-12-26",
     "time": "14:00",
     "datetime": "2026-12-26T14:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17258&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/romeo-and-juliet/9721/"
   },
   {
@@ -344,7 +344,7 @@
     "date": "2027-01-28",
     "time": "18:00",
     "datetime": "2027-01-28T18:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17287&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17287&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/don-quixote/9583/"
   },
   {
@@ -504,6 +504,18 @@
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/dance-lab-en/9976/"
   },
   {
+    "id": "insights-focus-john-cranko-school-2027-03-07-1400",
+    "company": "Stuttgart Ballet",
+    "city": "Stuttgart",
+    "venue": "John Cranko School",
+    "title": "Insights – Focus: John Cranko School",
+    "date": "2027-03-07",
+    "time": "14:00",
+    "datetime": "2027-03-07T14:00:00",
+    "ticketUrl": null,
+    "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/guided-tours-of-the-john-cranko-school/10428/"
+  },
+  {
     "id": "modern-elegies-2027-03-12-1900",
     "company": "Stuttgart Ballet",
     "city": "Stuttgart",
@@ -512,8 +524,20 @@
     "date": "2027-03-12",
     "time": "19:00",
     "datetime": "2027-03-12T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17315&kassierer=web&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/modern-elegies-en/9770/"
+  },
+  {
+    "id": "insights-focus-john-cranko-school-2027-03-17-1700",
+    "company": "Stuttgart Ballet",
+    "city": "Stuttgart",
+    "venue": "John Cranko School",
+    "title": "Insights – Focus: John Cranko School",
+    "date": "2027-03-17",
+    "time": "17:00",
+    "datetime": "2027-03-17T17:00:00",
+    "ticketUrl": null,
+    "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/guided-tours-of-the-john-cranko-school/10429/"
   },
   {
     "id": "modern-elegies-2027-03-17-1900",
@@ -524,7 +548,7 @@
     "date": "2027-03-17",
     "time": "19:00",
     "datetime": "2027-03-17T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17319&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17319&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/modern-elegies-en/9771/"
   },
   {
@@ -548,7 +572,7 @@
     "date": "2027-03-21",
     "time": "19:00",
     "datetime": "2027-03-21T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17323&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17323&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/modern-elegies-en/9773/"
   },
   {
@@ -560,7 +584,7 @@
     "date": "2027-03-26",
     "time": "17:00",
     "datetime": "2027-03-26T17:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17325&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17325&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/modern-elegies-en/9774/"
   },
   {
@@ -572,7 +596,7 @@
     "date": "2027-03-29",
     "time": "17:00",
     "datetime": "2027-03-29T17:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17328&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17328&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/modern-elegies-en/9775/"
   },
   {
@@ -584,7 +608,7 @@
     "date": "2027-03-31",
     "time": "19:00",
     "datetime": "2027-03-31T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17330&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17330&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/modern-elegies-en/9776/"
   },
   {
@@ -596,7 +620,7 @@
     "date": "2027-04-04",
     "time": "14:00",
     "datetime": "2027-04-04T14:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17334&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17334&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/modern-elegies-en/9777/"
   },
   {
@@ -608,7 +632,7 @@
     "date": "2027-04-04",
     "time": "19:00",
     "datetime": "2027-04-04T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17335&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17335&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/modern-elegies-en/9778/"
   },
   {
@@ -740,7 +764,7 @@
     "date": "2027-04-30",
     "time": "19:00",
     "datetime": "2027-04-30T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17354&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17354&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/don-quixote/9588/"
   },
   {
@@ -752,7 +776,7 @@
     "date": "2027-05-02",
     "time": "14:00",
     "datetime": "2027-05-02T14:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17355&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17355&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/don-quixote/9589/"
   },
   {
@@ -764,7 +788,7 @@
     "date": "2027-05-02",
     "time": "19:00",
     "datetime": "2027-05-02T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17356&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17356&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/don-quixote/9590/"
   },
   {
@@ -776,7 +800,7 @@
     "date": "2027-05-07",
     "time": "19:00",
     "datetime": "2027-05-07T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17358&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17358&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/don-quixote/9591/"
   },
   {
@@ -788,7 +812,7 @@
     "date": "2027-05-08",
     "time": "19:00",
     "datetime": "2027-05-08T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17359&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17359&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/don-quixote/9592/"
   },
   {
@@ -812,7 +836,7 @@
     "date": "2027-05-12",
     "time": "19:00",
     "datetime": "2027-05-12T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17363&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17363&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/don-quixote/9593/"
   },
   {
@@ -836,7 +860,7 @@
     "date": "2027-05-14",
     "time": "19:00",
     "datetime": "2027-05-14T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17365&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17365&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/don-quixote/9594/"
   },
   {
@@ -896,7 +920,7 @@
     "date": "2027-06-08",
     "time": "19:00",
     "datetime": "2027-06-08T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17384&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17384&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/for-maurice/9790/"
   },
   {
@@ -908,7 +932,7 @@
     "date": "2027-06-10",
     "time": "19:00",
     "datetime": "2027-06-10T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17386&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17386&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/for-maurice/9791/"
   },
   {
@@ -920,7 +944,7 @@
     "date": "2027-06-12",
     "time": "19:00",
     "datetime": "2027-06-12T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17388&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17388&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/for-maurice/9792/"
   },
   {
@@ -932,7 +956,7 @@
     "date": "2027-06-13",
     "time": "19:00",
     "datetime": "2027-06-13T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17389&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17389&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/for-maurice/9793/"
   },
   {
@@ -944,7 +968,7 @@
     "date": "2027-06-19",
     "time": "19:00",
     "datetime": "2027-06-19T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17391&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17391&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/for-maurice/9794/"
   },
   {
@@ -956,7 +980,7 @@
     "date": "2027-06-20",
     "time": "14:00",
     "datetime": "2027-06-20T14:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17392&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17392&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/for-maurice/9795/"
   },
   {
@@ -968,7 +992,7 @@
     "date": "2027-06-20",
     "time": "19:00",
     "datetime": "2027-06-20T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17393&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17393&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/for-maurice/9796/"
   },
   {
@@ -980,7 +1004,7 @@
     "date": "2027-06-26",
     "time": "19:00",
     "datetime": "2027-06-26T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17398&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17398&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/for-maurice/9797/"
   },
   {
@@ -1028,7 +1052,7 @@
     "date": "2027-07-16",
     "time": "19:00",
     "datetime": "2027-07-16T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17417&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17417&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/for-maurice/9798/"
   },
   {
@@ -1040,7 +1064,7 @@
     "date": "2027-07-17",
     "time": "19:00",
     "datetime": "2027-07-17T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17418&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17418&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/for-maurice/9799/"
   },
   {
@@ -1052,7 +1076,7 @@
     "date": "2027-07-18",
     "time": "11:00",
     "datetime": "2027-07-18T11:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17420&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17420&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/ballet-matinee-john-cranko-school/9580/"
   },
   {
@@ -1064,7 +1088,7 @@
     "date": "2027-07-19",
     "time": "19:00",
     "datetime": "2027-07-19T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17421&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17421&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/our-cranko/9782/"
   },
   {
@@ -1076,7 +1100,7 @@
     "date": "2027-07-20",
     "time": "19:00",
     "datetime": "2027-07-20T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17422&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17422&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/our-cranko/9783/"
   },
   {
@@ -1100,7 +1124,7 @@
     "date": "2027-07-24",
     "time": "18:00",
     "datetime": "2027-07-24T18:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17424&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17424&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/for-maurice/9800/"
   },
   {
@@ -1112,7 +1136,7 @@
     "date": "2027-07-25",
     "time": "11:00",
     "datetime": "2027-07-25T11:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17426&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17426&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/ballet-matinee-john-cranko-school/9581/"
   },
   {
@@ -1124,7 +1148,7 @@
     "date": "2027-07-25",
     "time": "19:00",
     "datetime": "2027-07-25T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17425&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17425&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/for-maurice/9801/"
   },
   {
@@ -1136,7 +1160,7 @@
     "date": "2027-07-26",
     "time": "19:00",
     "datetime": "2027-07-26T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17427&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17427&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/our-cranko/9784/"
   },
   {
@@ -1148,7 +1172,7 @@
     "date": "2027-07-27",
     "time": "19:00",
     "datetime": "2027-07-27T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17428&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17428&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/our-cranko/9785/"
   },
   {
@@ -1160,7 +1184,7 @@
     "date": "2027-07-28",
     "time": "19:00",
     "datetime": "2027-07-28T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17429&kassierer=web&language=en",
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17429&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/our-cranko/9786/"
   }
 ]
