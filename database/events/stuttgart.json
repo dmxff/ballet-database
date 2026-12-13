@@ -1,17 +1,5 @@
 [
   {
-    "id": "the-nutcracker-2026-12-12-1900",
-    "company": "Stuttgart Ballet",
-    "city": "Stuttgart",
-    "venue": "Opernhaus",
-    "title": "The Nutcracker",
-    "date": "2026-12-12",
-    "time": "19:00",
-    "datetime": "2026-12-12T19:00:00",
-    "ticketUrl": null,
-    "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/the-nutcracker/9707/"
-  },
-  {
     "id": "the-nutcracker-2026-12-15-1900",
     "company": "Stuttgart Ballet",
     "city": "Stuttgart",
