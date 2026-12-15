@@ -1,17 +1,5 @@
 [
   {
-    "id": "the-nut-cracker-2026-12-14-1930",
-    "company": "Staatsballett Berlin",
-    "city": "Berlin",
-    "venue": "Deutsche Oper Berlin",
-    "title": "The Nut­cracker",
-    "date": "2026-12-14",
-    "time": "19:30",
-    "datetime": "2026-12-14T19:30:00",
-    "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#a_858"
-  },
-  {
     "id": "2-chapters-love-2026-12-18-1930",
     "company": "Staatsballett Berlin",
     "city": "Berlin",
@@ -188,7 +176,7 @@
     "date": "2027-01-22",
     "time": "19:30",
     "datetime": "2027-01-22T19:30:00",
-    "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20310&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#a_873"
   },
   {
@@ -236,7 +224,7 @@
     "date": "2027-01-24",
     "time": "19:30",
     "datetime": "2027-01-24T19:30:00",
-    "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20238&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#a_866"
   },
   {
@@ -248,7 +236,7 @@
     "date": "2027-01-25",
     "time": "19:30",
     "datetime": "2027-01-25T19:30:00",
-    "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20240&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#a_867"
   },
   {
@@ -260,7 +248,7 @@
     "date": "2027-01-28",
     "time": "19:30",
     "datetime": "2027-01-28T19:30:00",
-    "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20311&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#a_874"
   },
   {
