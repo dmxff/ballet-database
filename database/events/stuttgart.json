@@ -1,17 +1,5 @@
 [
   {
-    "id": "the-nutcracker-2026-12-15-1900",
-    "company": "Stuttgart Ballet",
-    "city": "Stuttgart",
-    "venue": "Opernhaus",
-    "title": "The Nutcracker",
-    "date": "2026-12-15",
-    "time": "19:00",
-    "datetime": "2026-12-15T19:00:00",
-    "ticketUrl": null,
-    "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/the-nutcracker/9708/"
-  },
-  {
     "id": "the-nutcracker-2026-12-17-1900",
     "company": "Stuttgart Ballet",
     "city": "Stuttgart",
@@ -32,7 +20,7 @@
     "date": "2026-12-19",
     "time": "10:30",
     "datetime": "2026-12-19T10:30:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=30056&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/ballett-and-brezeln/9895/"
   },
   {
@@ -68,7 +56,7 @@
     "date": "2026-12-26",
     "time": "14:00",
     "datetime": "2026-12-26T14:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17258&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/romeo-and-juliet/9721/"
   },
   {
@@ -92,7 +80,7 @@
     "date": "2026-12-28",
     "time": "19:00",
     "datetime": "2026-12-28T19:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17261&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/romeo-and-juliet/9723/"
   },
   {
@@ -128,7 +116,7 @@
     "date": "2027-01-05",
     "time": "19:00",
     "datetime": "2027-01-05T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17269&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/romeo-and-juliet/9725/"
   },
   {
