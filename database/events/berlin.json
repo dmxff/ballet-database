@@ -9,7 +9,7 @@
     "time": "19:30",
     "datetime": "2026-12-18T19:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#a_870"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#p_870"
   },
   {
     "id": "the-nut-cracker-2026-12-19-1930",
@@ -21,7 +21,7 @@
     "time": "19:30",
     "datetime": "2026-12-19T19:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#a_859"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#p_859"
   },
   {
     "id": "2-chapters-love-2026-12-21-1930",
@@ -33,7 +33,7 @@
     "time": "19:30",
     "datetime": "2026-12-21T19:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#a_871"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#p_871"
   },
   {
     "id": "family-morning-2026-12-23-0930",
@@ -45,7 +45,7 @@
     "time": "09:30",
     "datetime": "2026-12-23T09:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/familymorning/122.html#a_1029"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/familymorning/122.html#p_1029"
   },
   {
     "id": "the-nut-cracker-2026-12-25-1500",
@@ -57,7 +57,7 @@
     "time": "15:00",
     "datetime": "2026-12-25T15:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#a_860"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#p_860"
   },
   {
     "id": "the-nut-cracker-2026-12-25-1930",
@@ -69,7 +69,7 @@
     "time": "19:30",
     "datetime": "2026-12-25T19:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#a_861"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#p_861"
   },
   {
     "id": "2-chapters-love-2026-12-28-1930",
@@ -81,7 +81,7 @@
     "time": "19:30",
     "datetime": "2026-12-28T19:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#a_872"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#p_872"
   },
   {
     "id": "family-morning-2026-12-29-0930",
@@ -93,7 +93,7 @@
     "time": "09:30",
     "datetime": "2026-12-29T09:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/familymorning/122.html#a_1030"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/familymorning/122.html#p_1030"
   },
   {
     "id": "the-nut-cracker-2026-12-29-1930",
@@ -105,7 +105,7 @@
     "time": "19:30",
     "datetime": "2026-12-29T19:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#a_862"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#p_862"
   },
   {
     "id": "tanztanz-2027-01-10-1100",
@@ -117,7 +117,7 @@
     "time": "11:00",
     "datetime": "2027-01-10T11:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/tanz-tanz-en/57.html#a_981"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/tanz-tanz-en/57.html#p_981"
   },
   {
     "id": "forum-2027-01-11-1900",
@@ -129,7 +129,7 @@
     "time": "19:00",
     "datetime": "2027-01-11T19:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20277&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/forum-en/78.html#a_839"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/forum-en/78.html#p_839"
   },
   {
     "id": "futura-danza-2027-01-12-1400",
@@ -141,7 +141,7 @@
     "time": "14:00",
     "datetime": "2027-01-12T14:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/futura-danza-en/365.html#a_989"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/futura-danza-en/365.html#p_989"
   },
   {
     "id": "the-nut-cracker-2027-01-16-1930",
@@ -153,7 +153,7 @@
     "time": "19:30",
     "datetime": "2027-01-16T19:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#a_863"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#p_863"
   },
   {
     "id": "the-nut-cracker-2027-01-17-1800",
@@ -165,7 +165,7 @@
     "time": "18:00",
     "datetime": "2027-01-17T18:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#a_864"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#p_864"
   },
   {
     "id": "2-chapters-love-2027-01-22-1930",
@@ -177,7 +177,7 @@
     "time": "19:30",
     "datetime": "2027-01-22T19:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#a_873"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#p_873"
   },
   {
     "id": "family-morning-2027-01-23-0930",
@@ -189,7 +189,7 @@
     "time": "09:30",
     "datetime": "2027-01-23T09:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/familymorning/122.html#a_1031"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/familymorning/122.html#p_1031"
   },
   {
     "id": "family-workshop-2027-01-24-1300",
@@ -201,7 +201,7 @@
     "time": "13:00",
     "datetime": "2027-01-24T13:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/familyworkshop-dob-en/113.html#a_1021"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/familyworkshop-dob-en/113.html#p_1021"
   },
   {
     "id": "the-nut-cracker-2027-01-24-1500",
@@ -213,7 +213,7 @@
     "time": "15:00",
     "datetime": "2027-01-24T15:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#a_865"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#p_865"
   },
   {
     "id": "the-nut-cracker-2027-01-24-1930",
@@ -225,7 +225,7 @@
     "time": "19:30",
     "datetime": "2027-01-24T19:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#a_866"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#p_866"
   },
   {
     "id": "the-nut-cracker-2027-01-25-1930",
@@ -237,7 +237,7 @@
     "time": "19:30",
     "datetime": "2027-01-25T19:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#a_867"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#p_867"
   },
   {
     "id": "2-chapters-love-2027-01-28-1930",
@@ -249,7 +249,7 @@
     "time": "19:30",
     "datetime": "2027-01-28T19:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#a_874"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#p_874"
   },
   {
     "id": "company-class-on-stage-2027-01-30-1100",
@@ -261,7 +261,7 @@
     "time": "11:00",
     "datetime": "2027-01-30T11:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20266&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/training-zum-zuschauen/97.html#a_882"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/training-zum-zuschauen/97.html#p_882"
   },
   {
     "id": "dance-workshop-for-everyone-2027-01-30-1300",
@@ -273,7 +273,7 @@
     "time": "13:00",
     "datetime": "2027-01-30T13:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/tanzworkshop-dob-en/368.html#a_996"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/tanzworkshop-dob-en/368.html#p_996"
   },
   {
     "id": "2-chapters-love-2027-02-01-1930",
@@ -285,7 +285,7 @@
     "time": "19:30",
     "datetime": "2027-02-01T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20312&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#a_875"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#p_875"
   },
   {
     "id": "ferienangebot-2027-02-02-1615",
@@ -297,7 +297,7 @@
     "time": "16:15",
     "datetime": "2027-02-02T16:15:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/ferienangebot-en/142.html#a_1059"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/ferienangebot-en/142.html#p_1059"
   },
   {
     "id": "2-chapters-love-2027-02-04-1930",
@@ -309,7 +309,7 @@
     "time": "19:30",
     "datetime": "2027-02-04T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20313&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#a_876"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#p_876"
   },
   {
     "id": "never-too-late-2027-02-08-1400",
@@ -321,7 +321,7 @@
     "time": "14:00",
     "datetime": "2027-02-08T14:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/knie-zu-spaet-en/167.html#a_1012"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/knie-zu-spaet-en/167.html#p_1012"
   },
   {
     "id": "never-too-late-2027-02-10-1400",
@@ -333,7 +333,7 @@
     "time": "14:00",
     "datetime": "2027-02-10T14:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/knie-zu-spaet-en/167.html#a_1013"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/knie-zu-spaet-en/167.html#p_1013"
   },
   {
     "id": "fearful-symmetries-2027-02-12-1930",
@@ -345,7 +345,7 @@
     "time": "19:30",
     "datetime": "2027-02-12T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20284&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#a_884"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#p_884"
   },
   {
     "id": "family-workshop-2027-02-14-1300",
@@ -357,7 +357,7 @@
     "time": "13:00",
     "datetime": "2027-02-14T13:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/sob-familyworkshop/116.html#a_1017"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/sob-familyworkshop/116.html#p_1017"
   },
   {
     "id": "fearful-symmetries-2027-02-14-1500",
@@ -369,7 +369,7 @@
     "time": "15:00",
     "datetime": "2027-02-14T15:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20286&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#a_885"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#p_885"
   },
   {
     "id": "fearful-symmetries-2027-02-14-1900",
@@ -381,7 +381,7 @@
     "time": "19:00",
     "datetime": "2027-02-14T19:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20285&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#a_886"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#p_886"
   },
   {
     "id": "fearful-symmetries-2027-02-18-1930",
@@ -393,7 +393,7 @@
     "time": "19:30",
     "datetime": "2027-02-18T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20287&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#a_887"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#p_887"
   },
   {
     "id": "ballett-gesprach-2027-02-21-1100",
@@ -405,7 +405,7 @@
     "time": "11:00",
     "datetime": "2027-02-21T11:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20323&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/ballet-talk/65.html#a_842"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/ballet-talk/65.html#p_842"
   },
   {
     "id": "fearful-symmetries-2027-02-21-1800",
@@ -417,7 +417,7 @@
     "time": "18:00",
     "datetime": "2027-02-21T18:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20288&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#a_888"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#p_888"
   },
   {
     "id": "fearful-symmetries-2027-02-26-1930",
@@ -429,7 +429,7 @@
     "time": "19:30",
     "datetime": "2027-02-26T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20289&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#a_889"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#p_889"
   },
   {
     "id": "fearful-symmetries-2027-02-27-1930",
@@ -441,7 +441,7 @@
     "time": "19:30",
     "datetime": "2027-02-27T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20290&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#a_890"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#p_890"
   },
   {
     "id": "premiere-talk-william-forsythe-ii-2027-03-07-1100",
@@ -453,7 +453,7 @@
     "time": "11:00",
     "datetime": "2027-03-07T11:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/premierengespraech-william-forsythe-ii-en/352.html#a_895"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/premierengespraech-william-forsythe-ii-en/352.html#p_895"
   },
   {
     "id": "fearful-symmetries-2027-03-07-1800",
@@ -465,7 +465,7 @@
     "time": "18:00",
     "datetime": "2027-03-07T18:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20291&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#a_891"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#p_891"
   },
   {
     "id": "william-forsythe-ii-2027-03-19-1930",
@@ -477,7 +477,7 @@
     "time": "19:30",
     "datetime": "2027-03-19T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20246&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#a_896"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#p_896"
   },
   {
     "id": "william-forsythe-ii-2027-03-20-1930",
@@ -489,7 +489,7 @@
     "time": "19:30",
     "datetime": "2027-03-20T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20247&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#a_897"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#p_897"
   },
   {
     "id": "tanztanz-2027-03-21-1100",
@@ -501,7 +501,7 @@
     "time": "11:00",
     "datetime": "2027-03-21T11:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/tanz-tanz-en/57.html#a_982"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/tanz-tanz-en/57.html#p_982"
   },
   {
     "id": "family-morning-2027-03-27-0930",
@@ -513,7 +513,7 @@
     "time": "09:30",
     "datetime": "2027-03-27T09:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/familymorning/122.html#a_1032"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/familymorning/122.html#p_1032"
   },
   {
     "id": "william-forsythe-ii-2027-03-27-1930",
@@ -525,7 +525,7 @@
     "time": "19:30",
     "datetime": "2027-03-27T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20248&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#a_898"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#p_898"
   },
   {
     "id": "holiday-camp-2027-03-30-0925",
@@ -537,7 +537,7 @@
     "time": "09:25",
     "datetime": "2027-03-30T09:25:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/feriencamp-en/161.html#a_986"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/feriencamp-en/161.html#p_986"
   },
   {
     "id": "fearful-symmetries-2027-03-31-1930",
@@ -549,7 +549,7 @@
     "time": "19:30",
     "datetime": "2027-03-31T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20292&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#a_892"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#p_892"
   },
   {
     "id": "family-morning-2027-04-02-0930",
@@ -561,7 +561,7 @@
     "time": "09:30",
     "datetime": "2027-04-02T09:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/familymorning/122.html#a_1033"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/familymorning/122.html#p_1033"
   },
   {
     "id": "diy-dance-it-yourself-2027-04-02-1730",
@@ -573,7 +573,7 @@
     "time": "17:30",
     "datetime": "2027-04-02T17:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/diy-dob-en/114.html#a_1025"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/diy-dob-en/114.html#p_1025"
   },
   {
     "id": "william-forsythe-ii-2027-04-02-1930",
@@ -585,7 +585,7 @@
     "time": "19:30",
     "datetime": "2027-04-02T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20249&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#a_899"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#p_899"
   },
   {
     "id": "fearful-symmetries-2027-04-06-1930",
@@ -597,7 +597,7 @@
     "time": "19:30",
     "datetime": "2027-04-06T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20293&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#a_893"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#p_893"
   },
   {
     "id": "forum-2027-04-07-1900",
@@ -609,7 +609,7 @@
     "time": "19:00",
     "datetime": "2027-04-07T19:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/forum0-en/385.html#a_1047"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/forum0-en/385.html#p_1047"
   },
   {
     "id": "william-forsythe-ii-2027-04-09-1930",
@@ -621,7 +621,7 @@
     "time": "19:30",
     "datetime": "2027-04-09T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20250&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#a_900"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#p_900"
   },
   {
     "id": "intune-2026-2027-04-11-1016",
@@ -633,7 +633,7 @@
     "time": "10:16",
     "datetime": "2027-04-11T10:16:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/intakt-kurs-en/370.html#a_1004"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/intakt-kurs-en/370.html#p_1004"
   },
   {
     "id": "william-forsythe-ii-2027-04-11-1800",
@@ -645,7 +645,7 @@
     "time": "18:00",
     "datetime": "2027-04-11T18:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20251&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#a_901"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#p_901"
   },
   {
     "id": "william-forsythe-ii-2027-04-14-1930",
@@ -657,7 +657,7 @@
     "time": "19:30",
     "datetime": "2027-04-14T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20252&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#a_902"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#p_902"
   },
   {
     "id": "fearful-symmetries-2027-04-15-1930",
@@ -669,7 +669,7 @@
     "time": "19:30",
     "datetime": "2027-04-15T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20294&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#a_894"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fearful-symmetries-en/303.html#p_894"
   },
   {
     "id": "company-class-on-stage-2027-04-17-1100",
@@ -681,7 +681,7 @@
     "time": "11:00",
     "datetime": "2027-04-17T11:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20267&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/training-zum-zuschauen/97.html#a_883"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/training-zum-zuschauen/97.html#p_883"
   },
   {
     "id": "dance-workshop-for-everyone-2027-04-17-1300",
@@ -693,7 +693,7 @@
     "time": "13:00",
     "datetime": "2027-04-17T13:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/tanzworkshop-dob-en/368.html#a_997"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/tanzworkshop-dob-en/368.html#p_997"
   },
   {
     "id": "futura-danza-2027-04-20-1400",
@@ -705,7 +705,7 @@
     "time": "14:00",
     "datetime": "2027-04-20T14:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/futura-danza-en/365.html#a_990"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/futura-danza-en/365.html#p_990"
   },
   {
     "id": "nureyev-2027-04-23-1930",
@@ -717,7 +717,7 @@
     "time": "19:30",
     "datetime": "2027-04-23T19:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/nureyev/301.html#a_908"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/nureyev/301.html#p_908"
   },
   {
     "id": "never-too-late-2027-04-26-1400",
@@ -729,7 +729,7 @@
     "time": "14:00",
     "datetime": "2027-04-26T14:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/knie-zu-spaet-en/167.html#a_1014"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/knie-zu-spaet-en/167.html#p_1014"
   },
   {
     "id": "nureyev-2027-04-26-1930",
@@ -741,7 +741,7 @@
     "time": "19:30",
     "datetime": "2027-04-26T19:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/nureyev/301.html#a_909"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/nureyev/301.html#p_909"
   },
   {
     "id": "never-too-late-2027-04-28-1400",
@@ -753,7 +753,7 @@
     "time": "14:00",
     "datetime": "2027-04-28T14:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/knie-zu-spaet-en/167.html#a_1015"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/knie-zu-spaet-en/167.html#p_1015"
   },
   {
     "id": "nureyev-2027-04-30-1930",
@@ -765,7 +765,7 @@
     "time": "19:30",
     "datetime": "2027-04-30T19:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/nureyev/301.html#a_910"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/nureyev/301.html#p_910"
   },
   {
     "id": "nureyev-2027-05-03-1930",
@@ -777,7 +777,7 @@
     "time": "19:30",
     "datetime": "2027-05-03T19:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/nureyev/301.html#a_911"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/nureyev/301.html#p_911"
   },
   {
     "id": "family-morning-2027-05-07-0930",
@@ -789,7 +789,7 @@
     "time": "09:30",
     "datetime": "2027-05-07T09:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/familymorning/122.html#a_1034"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/familymorning/122.html#p_1034"
   },
   {
     "id": "family-workshop-2027-05-07-1730",
@@ -801,7 +801,7 @@
     "time": "17:30",
     "datetime": "2027-05-07T17:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/familyworkshop-dob-en/113.html#a_1022"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/familyworkshop-dob-en/113.html#p_1022"
   },
   {
     "id": "nureyev-2027-05-07-1930",
@@ -813,7 +813,7 @@
     "time": "19:30",
     "datetime": "2027-05-07T19:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/nureyev/301.html#a_912"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/nureyev/301.html#p_912"
   },
   {
     "id": "nureyev-2027-05-12-1930",
@@ -825,7 +825,7 @@
     "time": "19:30",
     "datetime": "2027-05-12T19:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/nureyev/301.html#a_913"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/nureyev/301.html#p_913"
   },
   {
     "id": "2-chapters-love-2027-05-14-1930",
@@ -837,7 +837,7 @@
     "time": "19:30",
     "datetime": "2027-05-14T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20314&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#a_877"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#p_877"
   },
   {
     "id": "nureyev-2027-05-15-1930",
@@ -849,7 +849,7 @@
     "time": "19:30",
     "datetime": "2027-05-15T19:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/nureyev/301.html#a_914"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/nureyev/301.html#p_914"
   },
   {
     "id": "2-chapters-love-2027-05-16-1800",
@@ -861,7 +861,7 @@
     "time": "18:00",
     "datetime": "2027-05-16T18:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20315&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#a_878"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#p_878"
   },
   {
     "id": "nureyev-2027-05-17-1930",
@@ -873,7 +873,7 @@
     "time": "19:30",
     "datetime": "2027-05-17T19:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/nureyev/301.html#a_915"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/nureyev/301.html#p_915"
   },
   {
     "id": "step-ahead-2027-05-18-1000",
@@ -885,7 +885,7 @@
     "time": "10:00",
     "datetime": "2027-05-18T10:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fortbildung-en/162.html#a_1001"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/fortbildung-en/162.html#p_1001"
   },
   {
     "id": "2-chapters-love-2027-05-21-1930",
@@ -897,7 +897,7 @@
     "time": "19:30",
     "datetime": "2027-05-21T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20316&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#a_879"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#p_879"
   },
   {
     "id": "premiere-talk-der-liebhaber-2027-05-23-1100",
@@ -909,7 +909,7 @@
     "time": "11:00",
     "datetime": "2027-05-23T11:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/premierengespraech-der-liebhaber-en/351.html#a_916"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/premierengespraech-der-liebhaber-en/351.html#p_916"
   },
   {
     "id": "diy-dance-it-yourself-2027-05-23-1300",
@@ -921,7 +921,7 @@
     "time": "13:00",
     "datetime": "2027-05-23T13:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/sob-diy-en/111.html#a_1024"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/sob-diy-en/111.html#p_1024"
   },
   {
     "id": "2-chapters-love-2027-05-23-1500",
@@ -933,7 +933,7 @@
     "time": "15:00",
     "datetime": "2027-05-23T15:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20318&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#a_880"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#p_880"
   },
   {
     "id": "2-chapters-love-2027-05-23-1900",
@@ -945,7 +945,7 @@
     "time": "19:00",
     "datetime": "2027-05-23T19:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20317&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#a_881"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#p_881"
   },
   {
     "id": "chicxulub-or-the-devil-s-flea-2027-05-29-1600",
@@ -957,7 +957,7 @@
     "time": "16:00",
     "datetime": "2027-05-29T16:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20268&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/chicxulub-en/305.html#a_917"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/chicxulub-en/305.html#p_917"
   },
   {
     "id": "chicxulub-or-the-devil-s-flea-2027-05-31-1100",
@@ -969,7 +969,7 @@
     "time": "11:00",
     "datetime": "2027-05-31T11:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20269&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/chicxulub-en/305.html#a_918"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/chicxulub-en/305.html#p_918"
   },
   {
     "id": "chicxulub-or-the-devil-s-flea-2027-06-01-1100",
@@ -981,7 +981,7 @@
     "time": "11:00",
     "datetime": "2027-06-01T11:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20270&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/chicxulub-en/305.html#a_919"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/chicxulub-en/305.html#p_919"
   },
   {
     "id": "chicxulub-or-the-devil-s-flea-2027-06-01-1600",
@@ -993,7 +993,7 @@
     "time": "16:00",
     "datetime": "2027-06-01T16:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20271&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/chicxulub-en/305.html#a_920"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/chicxulub-en/305.html#p_920"
   },
   {
     "id": "chicxulub-or-the-devil-s-flea-2027-06-02-1100",
@@ -1005,7 +1005,7 @@
     "time": "11:00",
     "datetime": "2027-06-02T11:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20272&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/chicxulub-en/305.html#a_921"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/chicxulub-en/305.html#p_921"
   },
   {
     "id": "chicxulub-or-the-devil-s-flea-2027-06-03-1100",
@@ -1017,7 +1017,7 @@
     "time": "11:00",
     "datetime": "2027-06-03T11:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20273&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/chicxulub-en/305.html#a_922"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/chicxulub-en/305.html#p_922"
   },
   {
     "id": "chicxulub-or-the-devil-s-flea-2027-06-03-1600",
@@ -1029,7 +1029,7 @@
     "time": "16:00",
     "datetime": "2027-06-03T16:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20274&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/chicxulub-en/305.html#a_923"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/chicxulub-en/305.html#p_923"
   },
   {
     "id": "chicxulub-or-the-devil-s-flea-2027-06-04-1100",
@@ -1041,7 +1041,7 @@
     "time": "11:00",
     "datetime": "2027-06-04T11:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20275&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/chicxulub-en/305.html#a_924"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/chicxulub-en/305.html#p_924"
   },
   {
     "id": "der-liebhaber-2027-06-05-1930",
@@ -1053,7 +1053,7 @@
     "time": "19:30",
     "datetime": "2027-06-05T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20278&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-liebhaber-en/350.html#a_925"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-liebhaber-en/350.html#p_925"
   },
   {
     "id": "der-liebhaber-2027-06-11-1930",
@@ -1065,7 +1065,7 @@
     "time": "19:30",
     "datetime": "2027-06-11T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20279&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-liebhaber-en/350.html#a_926"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-liebhaber-en/350.html#p_926"
   },
   {
     "id": "william-forsythe-ii-2027-06-12-1930",
@@ -1077,7 +1077,7 @@
     "time": "19:30",
     "datetime": "2027-06-12T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20253&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#a_903"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#p_903"
   },
   {
     "id": "family-workshop-2027-06-13-1200",
@@ -1089,7 +1089,7 @@
     "time": "12:00",
     "datetime": "2027-06-13T12:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/sob-familyworkshop/116.html#a_1018"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/sob-familyworkshop/116.html#p_1018"
   },
   {
     "id": "der-liebhaber-2027-06-13-1400",
@@ -1101,7 +1101,7 @@
     "time": "14:00",
     "datetime": "2027-06-13T14:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20280&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-liebhaber-en/350.html#a_927"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-liebhaber-en/350.html#p_927"
   },
   {
     "id": "der-liebhaber-2027-06-16-1930",
@@ -1113,7 +1113,7 @@
     "time": "19:30",
     "datetime": "2027-06-16T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20281&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-liebhaber-en/350.html#a_928"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-liebhaber-en/350.html#p_928"
   },
   {
     "id": "william-forsythe-ii-2027-06-19-1930",
@@ -1125,7 +1125,7 @@
     "time": "19:30",
     "datetime": "2027-06-19T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20254&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#a_904"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#p_904"
   },
   {
     "id": "tanztanz-special-xxl-2027-06-20-1100",
@@ -1137,7 +1137,7 @@
     "time": "11:00",
     "datetime": "2027-06-20T11:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/tanztanz-special-xxl/363.html#a_983"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/tanztanz-special-xxl/363.html#p_983"
   },
   {
     "id": "forum-2027-06-23-1900",
@@ -1149,7 +1149,7 @@
     "time": "19:00",
     "datetime": "2027-06-23T19:00:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/forum0-en/385.html#a_1048"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/forum0-en/385.html#p_1048"
   },
   {
     "id": "staatliche-ballett-und-artistikschule-2027-06-24-1900",
@@ -1161,7 +1161,7 @@
     "time": "19:00",
     "datetime": "2027-06-24T19:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20319&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/staatliche-ballett-und-artistikschule/91.html#a_931"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/staatliche-ballett-und-artistikschule/91.html#p_931"
   },
   {
     "id": "william-forsythe-ii-2027-06-24-1930",
@@ -1173,7 +1173,7 @@
     "time": "19:30",
     "datetime": "2027-06-24T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20255&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#a_905"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#p_905"
   },
   {
     "id": "staatliche-ballett-und-artistikschule-2027-06-25-1900",
@@ -1185,7 +1185,7 @@
     "time": "19:00",
     "datetime": "2027-06-25T19:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20320&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/staatliche-ballett-und-artistikschule/91.html#a_932"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/staatliche-ballett-und-artistikschule/91.html#p_932"
   },
   {
     "id": "william-forsythe-ii-2027-06-25-1930",
@@ -1197,7 +1197,7 @@
     "time": "19:30",
     "datetime": "2027-06-25T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20256&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#a_906"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#p_906"
   },
   {
     "id": "william-forsythe-ii-2027-06-27-1900",
@@ -1209,7 +1209,7 @@
     "time": "19:00",
     "datetime": "2027-06-27T19:00:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20257&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#a_907"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/william-forsythe-ii-en/349.html#p_907"
   },
   {
     "id": "der-liebhaber-2027-06-30-1930",
@@ -1221,7 +1221,7 @@
     "time": "19:30",
     "datetime": "2027-06-30T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20282&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-liebhaber-en/350.html#a_929"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-liebhaber-en/350.html#p_929"
   },
   {
     "id": "family-morning-2027-07-01-0930",
@@ -1233,7 +1233,7 @@
     "time": "09:30",
     "datetime": "2027-07-01T09:30:00",
     "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/familymorning/122.html#a_1035"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/familymorning/122.html#p_1035"
   },
   {
     "id": "der-liebhaber-2027-07-02-1930",
@@ -1245,6 +1245,6 @@
     "time": "19:30",
     "datetime": "2027-07-02T19:30:00",
     "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20283&language=en",
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-liebhaber-en/350.html#a_930"
+    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-liebhaber-en/350.html#p_930"
   }
 ]
