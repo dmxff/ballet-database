@@ -1,17 +1,5 @@
 [
   {
-    "id": "the-nut-cracker-2026-12-19-1930",
-    "company": "Staatsballett Berlin",
-    "city": "Berlin",
-    "venue": "Deutsche Oper Berlin",
-    "title": "The Nut­cracker",
-    "date": "2026-12-19",
-    "time": "19:30",
-    "datetime": "2026-12-19T19:30:00",
-    "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#p_859"
-  },
-  {
     "id": "2-chapters-love-2026-12-21-1930",
     "company": "Staatsballett Berlin",
     "city": "Berlin",
@@ -272,7 +260,7 @@
     "date": "2027-02-01",
     "time": "19:30",
     "datetime": "2027-02-01T19:30:00",
-    "ticketUrl": "https://staatsballett-berlin.eventim-inhouse.de/webshop/webticket/shop?event=20312&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html#p_875"
   },
   {

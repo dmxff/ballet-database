@@ -1,17 +1,5 @@
 [
   {
-    "id": "romeo-and-juliet-2026-12-20-1700",
-    "company": "Stuttgart Ballet",
-    "city": "Stuttgart",
-    "venue": "Opernhaus",
-    "title": "Romeo and Juliet",
-    "date": "2026-12-20",
-    "time": "17:00",
-    "datetime": "2026-12-20T17:00:00",
-    "ticketUrl": null,
-    "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/romeo-and-juliet/9719/"
-  },
-  {
     "id": "romeo-and-juliet-2026-12-23-1900",
     "company": "Stuttgart Ballet",
     "city": "Stuttgart",
@@ -20,7 +8,7 @@
     "date": "2026-12-23",
     "time": "19:00",
     "datetime": "2026-12-23T19:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17255&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/romeo-and-juliet/9720/"
   },
   {
@@ -32,7 +20,7 @@
     "date": "2026-12-26",
     "time": "14:00",
     "datetime": "2026-12-26T14:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17258&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/romeo-and-juliet/9721/"
   },
   {
@@ -332,7 +320,7 @@
     "date": "2027-02-14",
     "time": "14:00",
     "datetime": "2027-02-14T14:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17299&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/don-quixote/9585/"
   },
   {
@@ -344,7 +332,7 @@
     "date": "2027-02-14",
     "time": "19:00",
     "datetime": "2027-02-14T19:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17300&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/don-quixote/9586/"
   },
   {
@@ -368,7 +356,7 @@
     "date": "2027-02-17",
     "time": "19:00",
     "datetime": "2027-02-17T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17302&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/don-quixote/9587/"
   },
   {
@@ -980,7 +968,7 @@
     "date": "2027-07-09",
     "time": "19:00",
     "datetime": "2027-07-09T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17407&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/our-cranko/9779/"
   },
   {
