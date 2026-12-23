@@ -8,7 +8,7 @@
     "date": "2026-12-23",
     "time": "19:00",
     "datetime": "2026-12-23T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17255&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/romeo-and-juliet/9720/"
   },
   {
@@ -200,7 +200,7 @@
     "date": "2027-01-16",
     "time": "11:00",
     "datetime": "2027-01-16T11:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=66012&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/behind-the-scenes/9890/"
   },
   {
@@ -404,7 +404,7 @@
     "date": "2027-02-26",
     "time": "16:30",
     "datetime": "2027-02-26T16:30:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=91348&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/guided-tours-of-the-john-cranko-school/10378/"
   },
   {
@@ -416,7 +416,7 @@
     "date": "2027-02-26",
     "time": "19:00",
     "datetime": "2027-02-26T19:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=66044&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/dance-lab-en/9974/"
   },
   {
@@ -428,7 +428,7 @@
     "date": "2027-02-27",
     "time": "18:00",
     "datetime": "2027-02-27T18:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=66045&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/dance-lab-en/9975/"
   },
   {
@@ -992,7 +992,7 @@
     "date": "2027-07-11",
     "time": "19:00",
     "datetime": "2027-07-11T19:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17410&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/our-cranko/9781/"
   },
   {
