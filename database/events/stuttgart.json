@@ -1,17 +1,5 @@
 [
   {
-    "id": "romeo-and-juliet-2026-12-23-1900",
-    "company": "Stuttgart Ballet",
-    "city": "Stuttgart",
-    "venue": "Opernhaus",
-    "title": "Romeo and Juliet",
-    "date": "2026-12-23",
-    "time": "19:00",
-    "datetime": "2026-12-23T19:00:00",
-    "ticketUrl": null,
-    "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/romeo-and-juliet/9720/"
-  },
-  {
     "id": "romeo-and-juliet-2026-12-26-1400",
     "company": "Stuttgart Ballet",
     "city": "Stuttgart",
@@ -80,7 +68,7 @@
     "date": "2027-01-05",
     "time": "19:00",
     "datetime": "2027-01-05T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17269&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/romeo-and-juliet/9725/"
   },
   {
@@ -404,7 +392,7 @@
     "date": "2027-02-26",
     "time": "16:30",
     "datetime": "2027-02-26T16:30:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=91348&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/guided-tours-of-the-john-cranko-school/10378/"
   },
   {
