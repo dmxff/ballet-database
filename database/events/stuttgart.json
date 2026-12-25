@@ -272,7 +272,7 @@
     "date": "2027-01-28",
     "time": "18:00",
     "datetime": "2027-01-28T18:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17287&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/don-quixote/9583/"
   },
   {
@@ -980,7 +980,7 @@
     "date": "2027-07-11",
     "time": "19:00",
     "datetime": "2027-07-11T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17410&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/our-cranko/9781/"
   },
   {
@@ -1076,7 +1076,7 @@
     "date": "2027-07-25",
     "time": "11:00",
     "datetime": "2027-07-25T11:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17426&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/ballet-matinee-john-cranko-school/9581/"
   },
   {
