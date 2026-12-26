@@ -716,7 +716,7 @@
     "date": "2027-05-02",
     "time": "14:00",
     "datetime": "2027-05-02T14:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17355&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/don-quixote/9589/"
   },
   {
