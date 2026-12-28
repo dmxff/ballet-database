@@ -44,7 +44,7 @@
     "date": "2027-01-05",
     "time": "19:00",
     "datetime": "2027-01-05T19:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17269&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/romeo-and-juliet/9725/"
   },
   {
@@ -68,7 +68,7 @@
     "date": "2027-01-06",
     "time": "19:00",
     "datetime": "2027-01-06T19:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17270&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/romeo-and-juliet/9726/"
   },
   {
@@ -404,7 +404,7 @@
     "date": "2027-02-28",
     "time": "17:00",
     "datetime": "2027-02-28T17:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=66046&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/dance-lab-en/9976/"
   },
   {
@@ -680,7 +680,7 @@
     "date": "2027-04-30",
     "time": "19:00",
     "datetime": "2027-04-30T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17354&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/don-quixote/9588/"
   },
   {
@@ -992,7 +992,7 @@
     "date": "2027-07-18",
     "time": "11:00",
     "datetime": "2027-07-18T11:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17420&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/ballet-matinee-john-cranko-school/9580/"
   },
   {
