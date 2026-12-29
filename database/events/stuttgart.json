@@ -1,17 +1,5 @@
 [
   {
-    "id": "romeo-and-juliet-2026-12-28-1900",
-    "company": "Stuttgart Ballet",
-    "city": "Stuttgart",
-    "venue": "Opernhaus",
-    "title": "Romeo and Juliet",
-    "date": "2026-12-28",
-    "time": "19:00",
-    "datetime": "2026-12-28T19:00:00",
-    "ticketUrl": null,
-    "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/romeo-and-juliet/9723/"
-  },
-  {
     "id": "romeo-and-juliet-2026-12-31-1700",
     "company": "Stuttgart Ballet",
     "city": "Stuttgart",
@@ -44,7 +32,7 @@
     "date": "2027-01-05",
     "time": "19:00",
     "datetime": "2027-01-05T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17269&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/romeo-and-juliet/9725/"
   },
   {
@@ -140,7 +128,7 @@
     "date": "2027-01-15",
     "time": "19:00",
     "datetime": "2027-01-15T19:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=66011&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/behind-the-scenes/9889/"
   },
   {
@@ -728,7 +716,7 @@
     "date": "2027-05-08",
     "time": "19:00",
     "datetime": "2027-05-08T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17359&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/don-quixote/9592/"
   },
   {
