@@ -1,29 +1,5 @@
 [
   {
-    "id": "family-morning-2026-12-29-0930",
-    "company": "Staatsballett Berlin",
-    "city": "Berlin",
-    "venue": "Ballettsäle des Staatsballetts Berlin",
-    "title": "Family morning",
-    "date": "2026-12-29",
-    "time": "09:30",
-    "datetime": "2026-12-29T09:30:00",
-    "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/familymorning/122.html#p_1030"
-  },
-  {
-    "id": "the-nut-cracker-2026-12-29-1930",
-    "company": "Staatsballett Berlin",
-    "city": "Berlin",
-    "venue": "Deutsche Oper Berlin",
-    "title": "The Nut­cracker",
-    "date": "2026-12-29",
-    "time": "19:30",
-    "datetime": "2026-12-29T19:30:00",
-    "ticketUrl": null,
-    "officialUrl": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html#p_862"
-  },
-  {
     "id": "tanztanz-2027-01-10-1100",
     "company": "Staatsballett Berlin",
     "city": "Berlin",
