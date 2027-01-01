@@ -1,29 +1,5 @@
 [
   {
-    "id": "romeo-and-juliet-2026-12-31-1700",
-    "company": "Stuttgart Ballet",
-    "city": "Stuttgart",
-    "venue": "Opernhaus",
-    "title": "Romeo and Juliet",
-    "date": "2026-12-31",
-    "time": "17:00",
-    "datetime": "2026-12-31T17:00:00",
-    "ticketUrl": null,
-    "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/romeo-and-juliet/9724/"
-  },
-  {
-    "id": "new-year-s-eve-tour-of-the-john-cranko-school-2026-12-31-2230",
-    "company": "Stuttgart Ballet",
-    "city": "Stuttgart",
-    "venue": "John Cranko School",
-    "title": "New Year's Eve Tour of the John Cranko School",
-    "date": "2026-12-31",
-    "time": "22:30",
-    "datetime": "2026-12-31T22:30:00",
-    "ticketUrl": null,
-    "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/guided-tours-of-the-john-cranko-school/10373/"
-  },
-  {
     "id": "romeo-and-juliet-2027-01-05-1900",
     "company": "Stuttgart Ballet",
     "city": "Stuttgart",
@@ -344,7 +320,7 @@
     "date": "2027-02-21",
     "time": "19:00",
     "datetime": "2027-02-21T19:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=48278&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/noverre-young-choreographers/9883/"
   },
   {
@@ -464,7 +440,7 @@
     "date": "2027-03-17",
     "time": "19:00",
     "datetime": "2027-03-17T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17319&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/modern-elegies-en/9771/"
   },
   {
@@ -752,7 +728,7 @@
     "date": "2027-05-12",
     "time": "19:00",
     "datetime": "2027-05-12T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17363&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/don-quixote/9593/"
   },
   {
