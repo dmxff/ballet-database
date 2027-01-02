@@ -32,7 +32,7 @@
     "date": "2027-01-06",
     "time": "19:00",
     "datetime": "2027-01-06T19:00:00",
-    "ticketUrl": null,
+    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=17270&language=en",
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/romeo-and-juliet/9726/"
   },
   {
@@ -320,7 +320,7 @@
     "date": "2027-02-21",
     "time": "19:00",
     "datetime": "2027-02-21T19:00:00",
-    "ticketUrl": "https://ticket.staatstheater-stuttgart.de/eventim.webshop/webticket/shop?&event=48278&language=en",
+    "ticketUrl": null,
     "officialUrl": "https://www.stuttgart-ballet.de/schedule/calendar/noverre-young-choreographers/9883/"
   },
   {
